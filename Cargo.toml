@@ -1,0 +1,24 @@
+[package]
+name = "buriki-actor"
+version = "0.0.1"
+authors = ["ikata"]
+edition = "2024"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[dependencies]
+buriki-system = { path = "src/buriki-system" }
+anyhow = "1.0"
+dioxus = { version = "0.7.3", features = ["router"] }
+dioxus-desktop = "0.7.3"
+uuid = { version = "1.21", features = ["v7"] }
+rfd = "0.17.2"
+
+[features]
+default = ["desktop"]
+# The feature that are only required for the web = ["dioxus/web"] build target should be optional and only enabled in the web = ["dioxus/web"] feature
+web = ["dioxus/web"]
+# The feature that are only required for the desktop = ["dioxus/desktop"] build target should be optional and only enabled in the desktop = ["dioxus/desktop"] feature
+desktop = ["dioxus/desktop"]
+# The feature that are only required for the mobile = ["dioxus/mobile"] build target should be optional and only enabled in the mobile = ["dioxus/mobile"] feature
+mobile = ["dioxus/mobile"]

@@ -1,0 +1,164 @@
+@import "tailwindcss";
+
+/* Systemテーマのデフォルト設定 */
+:root {
+  /* ウィンドウカラー */
+  --window-bg: #ffffff; /*bg-white*/
+  --window-text: #000000; /*bg-black*/
+  --button-bg: oklch(62.3% 0.214 259.815); /*bg-blue-500*/
+  --button-text: #ffffff; /*bg-white*/
+  --leftbutton-bg: oklch(96.7% 0.003 264.542); /*bg-gray-100*/
+  /* スクリプトラインのビューワー */
+  --scriptline-window-bg: oklch(96.7% 0.003 264.542); /*bg-gray-100*/
+  /* スクリプトライン - 削除ボタン */
+  --removebutton-bg: #ffffff; /*bg-white*/
+  /* スクリプトライン - セリフ */
+  --dialogue-bg: oklch(97% 0.014 254.604); /* bg-blue-50 */
+  --dialogue-text: oklch(28.2% 0.091 267.935); /* text-blue-950 */
+  /* スクリプトライン - ナレーション */
+  --narration-bg: oklch(97.9% 0.021 166.113); /* bg-emerald-50 */
+  --narration-text: oklch(26.2% 0.051 172.552); /* text-emerald-950 */
+  /* スクリプトライン - ト書き */
+  --stage-direction-bg: oklch(98.4% 0.019 200.873); /* bg-cyan-50 */
+  --stage-direction-text: oklch(30.2% 0.056 229.695); /* text-cyan-950 */
+  /* スクリプトライン - チャプター */
+  --chapter-bg: oklch(98% 0.016 73.684); /* bg-orange-50 */
+  --chapter-text: oklch(26.6% 0.079 36.259); /* text-orange-950 */
+  /* スクリプトライン - BGM */
+  --bgm-bg: oklch(96.9% 0.016 293.756); /* bg-violet-50 */
+  --bgm-text: oklch(28.3% 0.141 291.089); /* text-violet-950 */
+  /* スクリプトライン - SE */
+  --se-bg: oklch(97.7% 0.017 320.058); /* bg-fuchsia-50 */
+  --se-text: oklch(29.3% 0.136 325.661); /* text-fuchsia-950 */
+  /* スクリプトライン - なし */
+  --none-bg: oklch(98.5% 0.002 247.839); /*bg-gray-50*/
+  --none-text: oklch(63.7% 0.237 25.331); /*bg-red-950*/
+}
+:root details summary:hover {
+  --window-bg: #e5e7eb; /*bg-gray-100*/
+}
+:root a:hover{
+  --leftbutton-bg: oklch(92.8% 0.006 264.531); /*bg-gray-200*/
+}
+:root button:enabled:hover{
+  --button-bg: oklch(54.6% 0.245 262.881); /*bg-blue-600*/
+  --leftbutton-bg: oklch(92.8% 0.006 264.531); /*bg-gray-200*/
+  --removebutton-bg: oklch(93.6% 0.032 17.717); /*bg-red-100*/
+}
+:root button:disabled{
+  --button-bg: oklch(55.1% 0.027 264.364); /*bg-gray-500*/
+  --removebutton-bg: oklch(55.1% 0.027 264.364); /*bg-gray-200*/
+}
+
+[data-theme="Black"] {
+  /* ウィンドウカラー */
+  --window-bg: #000000; /*bg-black*/
+  --window-text: #ffffff; /*bg-white*/
+  --button-bg: oklch(62.3% 0.214 259.815); /*bg-blue-500*/
+  --button-text: #ffffff; /*bg-white*/
+  --leftbutton-bg: oklch(21% 0.034 264.665); /*bg-gray-900*/
+  /* スクリプトラインのビューワー */
+  --scriptline-window-bg: oklch(21% 0.034 264.665); /*bg-gray-900*/
+  /* スクリプトライン - 削除ボタン */
+  --removebutton-bg: #000000; /*bg-black*/
+  /* スクリプトライン - セリフ */
+  --dialogue-bg: oklch(28.2% 0.091 267.935); /* bg-blue-950 */
+  --dialogue-text: oklch(97% 0.014 254.604); /* text-blue-50 */
+  /* スクリプトライン - ナレーション */
+  --narration-bg: oklch(26.2% 0.051 172.552); /* bg-emerald-950 */
+  --narration-text: oklch(97.9% 0.021 166.113); /* text-emerald-50 */
+  /* スクリプトライン - ト書き */
+  --stage-direction-bg: oklch(30.2% 0.056 229.695); /* bg-cyan-950 */
+  --stage-direction-text: oklch(98.4% 0.019 200.873); /* text-cyan-50 */
+  /* スクリプトライン - チャプター */
+  --chapter-bg: oklch(26.6% 0.079 36.259); /* bg-orange-950 */
+  --chapter-text: oklch(98% 0.016 73.684); /* text-orange-50 */
+  /* スクリプトライン - BGM */
+  --bgm-bg: oklch(28.3% 0.141 291.089); /* bg-violet-950 */
+  --bgm-text: oklch(96.9% 0.016 293.756); /* text-violet-50 */
+  /* スクリプトライン - SE */
+  --se-bg: oklch(29.3% 0.136 325.661); /* bg-fuchsia-950 */
+  --se-text: oklch(97.7% 0.017 320.058); /* text-fuchsia-50 */
+  /* スクリプトライン - なし */
+  --none-bg: oklch(13% 0.028 261.692); /*bg-gray-950*/
+  --none-text: oklch(63.7% 0.237 25.331); /*bg-red-950*/
+}
+[data-theme="Black"] details summary:hover {
+  --window-bg: oklch(21% 0.034 264.665); /*bg-gray-900*/
+}
+[data-theme="Black"] a:hover{
+  --leftbutton-bg: oklch(27.8% 0.033 256.848); /*bg-gray-200*/
+}
+[data-theme="Black"] button:hover{
+  --button-bg:oklch(70.7% 0.165 254.624); /*bg-blue-400*/
+  --leftbutton-bg: oklch(27.8% 0.033 256.848); /*bg-gray-800*/
+  --removebutton-bg: oklch(41% 0.159 10.272);
+}
+
+[data-theme="NightBlue"] {
+  /* ウィンドウカラー */
+  --window-bg: oklch(20.8% 0.042 265.755); /*bg-slate-900*/
+  --window-text: oklch(96.8% 0.007 247.896); /*bg-slate-100*/
+  --button-bg: oklch(42.4% 0.199 265.638); /*bg-blue-800*/
+  --button-text: oklch(96.8% 0.007 247.896); /*bg-slate-100*/
+  --leftbutton-bg: oklch(27.9% 0.041 260.031); /*bg-slate-800*/
+  /* スクリプトラインのビューワー */
+  --scriptline-window-bg: oklch(27.9% 0.041 260.031); /*bg-slate-800*/
+  /* スクリプトライン - 削除ボタン */
+  --removebutton-bg: oklch(20.8% 0.042 265.755); /*bg-slate-900*/
+  /* スクリプトライン - セリフ */
+  --dialogue-bg: oklch(28.2% 0.091 267.935); /* bg-blue-950 */
+  --dialogue-text: oklch(97% 0.014 254.604); /* text-blue-50 */
+  /* スクリプトライン - ナレーション */
+  --narration-bg: oklch(26.2% 0.051 172.552); /* bg-emerald-950 */
+  --narration-text: oklch(97.9% 0.021 166.113); /* text-emerald-50 */
+  /* スクリプトライン - ト書き */
+  --stage-direction-bg: oklch(30.2% 0.056 229.695); /* bg-cyan-950 */
+  --stage-direction-text: oklch(98.4% 0.019 200.873); /* text-cyan-50 */
+  /* スクリプトライン - チャプター */
+  --chapter-bg: oklch(26.6% 0.079 36.259); /* bg-orange-950 */
+  --chapter-text: oklch(98% 0.016 73.684); /* text-orange-50 */
+  /* スクリプトライン - BGM */
+  --bgm-bg: oklch(28.3% 0.141 291.089); /* bg-violet-950 */
+  --bgm-text: oklch(96.9% 0.016 293.756); /* text-violet-50 */
+  /* スクリプトライン - SE */
+  --se-bg: oklch(29.3% 0.136 325.661); /* bg-fuchsia-950 */
+  --se-text: oklch(97.7% 0.017 320.058); /* text-fuchsia-50 */
+  /* スクリプトライン - なし */
+  --none-bg: oklch(13% 0.028 261.692); /*bg-gray-950*/
+  --none-text: oklch(63.7% 0.237 25.331); /*bg-red-950*/
+}
+[data-theme="NightBlue"] details summary:hover {
+  --window-bg: oklch(27.9% 0.041 260.031); /*bg-slate-800*/
+}
+[data-theme="NightBlue"] a:hover{
+  --leftbutton-bg: oklch(37.2% 0.044 257.287); /*bg-slate-700*/
+}
+[data-theme="NightBlue"] button:hover{
+  --button-bg:oklch(48.8% 0.243 264.376); /*bg-blue-700*/
+  --leftbutton-bg: oklch(37.2% 0.044 257.287); /*bg-slate-700*/
+  --removebutton-bg: oklch(39.6% 0.141 25.723)
+}
+[data-theme="NightBlue"] button:disabled{
+  --button-bg: oklch(55.4% 0.046 257.417); /*bg-slate-500*/
+  --removebutton-bg: oklch(55.4% 0.046 257.417); /*bg-slate-500*/
+}
+
+/* data-theme-windowsgray */
+[data-theme="windowsgray"] {
+  /* ウィンドウカラー */
+  --window-bg: rgb(32,32,32);
+  --window-text: #ffffff;
+  --scriptline-window-bg: rgb(45,45,45);
+  --summary-bg: rgb(32,32,32);
+  --button-bg: rgb(72,178,233);
+  --button-text: #ffffff;
+  --leftbutton-bg: rgb(32,32,32);
+}
+[data-theme="windowsgray"] details summary:hover {
+  --window-bg: rgb(45,45,45);
+}
+[data-theme="windowsgray"] button:hover{
+  --button-bg:rgb(73,179,234);
+  --leftbutton-bg: rgb(45,45,45);
+}

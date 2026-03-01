@@ -1,0 +1,14 @@
+[package]
+name = "buriki-system"
+version = "0.0.1"
+edition = "2024"
+license-file = "LICENSE"
+
+[dependencies]
+anyhow = "1.0"
+rand = "0.10"
+undo = "0.52"
+uuid = { version = "1.21", features = ["v7"] }
+# cairo-rs = "0.21"
+# pango = "0.21"
+# pangocairo = "0.21"
